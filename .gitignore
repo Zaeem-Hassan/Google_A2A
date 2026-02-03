@@ -1,1 +1,5 @@
-.env
+.envgoal.png
+a2a-project.excalidraw
+*.lock
+__pycache__/
+.venv/
